@@ -257,3 +257,5 @@ If you find MCP servers useful, please consider starring the repository and cont
 ---
 
 Managed by Anthropic, but built together with the community. The Model Context Protocol is open source and we encourage everyone to contribute their own servers and improvements!
+
+- **[Agent Broker](https://github.com/basilalshukaili/agentbroker)** — Horizontal agent-to-business action layer. 13 MCP tools to find, verify, message, and book appointments with small businesses worldwide. Turns any Cal.com / Calendly / Doctolib / Booksy / OpenTable URL into a bookable SMB. Built-in TCPA / GDPR / CASL compliance. Free tier: 100 ops/month. Endpoint: https://agent-broker-edge.basil-agent.workers.dev/mcp
